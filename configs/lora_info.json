@@ -1,0 +1,30 @@
+{
+ "name": "hoi4-LEPEXP_focus-icon-skill",
+ "version": "v2.2.0",
+ "model": {
+  "lora_file": "hoi4_v2_2_final.safetensors",
+  "size_bytes": 198237768,
+  "sha256": "471d433d3e91ba0c98cd4f0f082ce48a2dae7fce3450a1a303071b1387876602",
+  "release_url": "https://github.com/Crosby211/hoi4-LEPEXP_focus-icon-skill/releases/tag/v2.2.0",
+  "recommended_strength": 0.7,
+  "base_model": "OpenMOSS MOSS-Image-SFT (int8 ConvRot repack: moss_image_sft_int8_convrot.safetensors, text encoder qwen3.5_9b_int8_convrot.safetensors, vae flux2-vae_small.safetensors) — obtain separately from official model page; check its license.",
+  "resolution": [
+   576,
+   496
+  ],
+  "steps": 30,
+  "cfg": 3.0
+ },
+ "workflow": "workflows/hoi4_focus_api.json",
+ "prompt": {
+  "kr": "hoi4_focus, national focus icon, Kaiserreich style, ...",
+  "kx": "hoi4_focus, national focus icon, Kaiserredux style, bold cartoon illustration with thick dark outlines and vivid flat colors, ...",
+  "vanilla": "hoi4_focus, national focus icon, vanilla style, ...",
+  "portrait_prefix": "portrait focus icon, silver grey metallic relief portrait of ..."
+ },
+ "license": {
+  "code": "MIT (LICENSE)",
+  "weights": "Custom HOI4 Fan Content - Non-Commercial (LICENSE-WEIGHTS.md)"
+ },
+ "training_data_note": "Trained on 10,175 HOI4 focus/national-spirit icons (vanilla 5,165 / Kaiserreich 3,267 / Kaiserredux 1,487 / RMC 256). No game or mod image assets are redistributed in this repository."
+}
